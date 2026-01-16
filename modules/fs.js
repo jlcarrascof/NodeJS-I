@@ -1,9 +1,19 @@
 const fs = require('fs');
 
-function readFile(route, cb) {
+function readMyFile(route, cb) {
     fs.readFile(route, (err, data) => {
         cb(data.toString())
     })
 }
 
-readFile(__dirname + '/myfile.txt', console.log);
+function writeMyFile(route, content, cb) {
+    fs.writeFile(route, content, function (err) {
+        if (err) {
+            console.error(`I couldn't write the file`, err);
+        } else {
+            console.log(`I could write the file`);
+        }
+    })
+}
+
+// readMyFile(__dirname + '/myfile.txt', console.log);
