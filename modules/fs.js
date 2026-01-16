@@ -2,8 +2,8 @@ const fs = require('fs');
 
 function readFile(route, cb) {
     fs.readFile(route, (err, data) => {
-        console.log(data.toString())
+        cb(data.toString())
     })
 }
 
-readFile(__dirname + '/myfile.txt');
+readFile(__dirname + '/myfile.txt', console.log);
