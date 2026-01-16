@@ -16,4 +16,6 @@ function writeMyFile(route, content, cb) {
     })
 }
 
+writeMyFile(__dirname + '/myNewFile.txt', `The coño of ñoño has one moño`, console.log)
+
 // readMyFile(__dirname + '/myfile.txt', console.log);
