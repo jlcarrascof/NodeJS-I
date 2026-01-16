@@ -16,6 +16,12 @@ function writeMyFile(route, content, cb) {
     })
 }
 
+function deleteFile(route, cb) {
+    fs.unlink(route, cb);
+}
+
 // writeMyFile(__dirname + '/myNewFile.txt', `The coño of ñoño has one moño`, console.log)
 
-readMyFile(__dirname + '/myNewfile.txt', console.log);
+// readMyFile(__dirname + '/myfile.txt', console.log);
+
+deleteFile(__dirname + '/myNewFile.txt', console.log);
