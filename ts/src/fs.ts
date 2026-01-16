@@ -27,5 +27,5 @@ function deleteFile(route: string, cb: (err?: NodeJS.ErrnoException | null) => v
 // Ejemplos de uso:
 // writeMyFile(__dirname + '/myNewFile.txt', `The coño of ñoño has one moño`, console.log);
 // readMyFile(__dirname + '/myfile.txt', console.log);
-// deleteFile(__dirname + '/myNewFile.txt', (err) => console.log(err ?? 'File deleted'));
+deleteFile(__dirname + '/myNewFile.txt', (err) => console.log(err ?? 'File deleted'));
 
