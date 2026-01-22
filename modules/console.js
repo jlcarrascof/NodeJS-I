@@ -1,8 +1,9 @@
+console.group('Kind of console');
 console.log('Something ....');
 console.info('Hello, info...');
 console.error('Hello, error ....');
 console.warn('Hello, warn...');
-
+console.groupEnd('Kind of console');
 var table = [
     {
         a: 1,
