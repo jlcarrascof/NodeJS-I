@@ -17,3 +17,16 @@ var table = [
 
 console.log(table);
 console.table(table);
+
+
+// Functions ....
+
+function function1() {
+    function2();    
+}
+
+function function2() {
+    //
+}
+
+console.log(`Let's start with functions...`);
