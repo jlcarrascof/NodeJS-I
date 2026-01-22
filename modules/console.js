@@ -26,6 +26,7 @@ function function1() {
     console.log('This is from function 1');
     console.log('This is too from function 1');
     function2();    
+    console.log('We returned to function 1');
     console.groupEnd('Function 1');
 }
 
@@ -37,3 +38,9 @@ function function2() {
 
 console.log(`Let's start with functions...`);
 function1();
+
+console.count('times');
+console.count('times');
+console.count('times');
+console.countReset('times');
+console.count('times');
