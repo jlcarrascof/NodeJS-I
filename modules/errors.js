@@ -1,9 +1,13 @@
+function anotherFunction() {
+    return itBreaks();
+}
+
 function itBreaks() {
     return 3 + z;
 }
 
 try {
-    itBreaks();
+    anotherFunction();
 } catch (err) {
     console.error('Something is broken');
     console.error(err.message);
