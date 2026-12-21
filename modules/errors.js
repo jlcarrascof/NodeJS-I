@@ -6,15 +6,22 @@ function itBreaks() {
     return 3 + z;
 }
 
-function itBreaksAsync() {
+function itBreaksAsync(cb) {
     setTimeout(function () {
-        return 3 + z;
+        try {
+            return 3 + z;
+        } catch (err) {
+            console.error('Error on itBreaksAsync');
+            cb(err);
+        }
     })
 }
 
 try {
     // anotherFunction();
-    itBreaksAsync();
+    itBreaksAsync(function (err) {
+        console.log(err.message);
+    });
 } catch (err) {
     console.error('Something is broken');
     console.error(err.message);
