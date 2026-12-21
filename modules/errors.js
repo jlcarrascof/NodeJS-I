@@ -1,5 +1,5 @@
 function anotherFunction() {
-    return itBreaks();
+    itBreaks();
 }
 
 function itBreaks() {
