@@ -26,3 +26,7 @@ let myProcess = spawn('ls', ['-la']);
 
 console.log(myProcess.pid);
 console.log(myProcess.connected);
+
+myProcess.stdout.on('data', function (myData) {
+    console.log(myData.toString());
+})
