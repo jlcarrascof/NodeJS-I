@@ -6,8 +6,15 @@ function itBreaks() {
     return 3 + z;
 }
 
+function itBreaksAsync() {
+    setTimeout(function () {
+        return 3 + z;
+    })
+}
+
 try {
-    anotherFunction();
+    // anotherFunction();
+    itBreaksAsync();
 } catch (err) {
     console.error('Something is broken');
     console.error(err.message);
