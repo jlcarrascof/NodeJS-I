@@ -1,4 +1,4 @@
-const { exec } = require('child_process');
+const { exec, spawn } = require('child_process');
 const { stdout, stderr } = require('process');
 /*
 exec('ls -la', (err, stdout, stderr) => {
@@ -11,6 +11,7 @@ exec('ls -la', (err, stdout, stderr) => {
 })
 */
 
+/*
 exec('node modules/console.js', (err, stdout, stderr) => {
     if (err) {
         console.error(err);
@@ -19,3 +20,9 @@ exec('node modules/console.js', (err, stdout, stderr) => {
 
     console.log(stdout);
 })
+*/
+
+let myProcess = spawn('ls', ['-la']);
+
+console.log(myProcess.pid);
+console.log(myProcess.connected);
