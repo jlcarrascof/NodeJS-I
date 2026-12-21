@@ -2,4 +2,8 @@ function itBreaks() {
     return 3 + z;
 }
 
-itBreaks();
+try {
+    itBreaks();
+} catch (err) {
+    console.error('Something is broken');
+}
